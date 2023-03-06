@@ -34,9 +34,24 @@ _P: Je combineert aangeboden principes en conventies op het gebied van frontend,
 *** 
 
 ### Analyseren 🔍
-- leertaak onderzoeken (presentatie, instructies lezen)
+
+_Aanpak Analysefase: grip krijgen op een taak door het voeren van een gesprek met jouw opdrachtgever, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done._
+
+* _Kies User Story (uit backlog [FDND Agency](https://github.com/fdnd-agency))._
+* _Welke content User Story staat al in REST API?_
+* _Relevant studentenwerk semester 1 bekijken_
+* _Briefing/debriefing_
+* _Inrichten ontwikkelomgeving: Fork + clone leertaak._ ✔(06-03-'23)
+* _Server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON: Installeer de Node ontwikkelomgeving + installeer packages. Maak nodige Node server files + folders aan._
+* _Test de Node server: JSON v/d REST API fetchen + loggen._
+
+<br>
+<br>
+<br>
+
+- leertaak onderzoeken (presentatie, instructies lezen) ✔(06-03-'23) 
+- overleggen met klasgenoten (heb ik iets gemist + vragen welke opdrachtgever + hoe contact voor briefing)
 - (de)briefing opdrachtgever
--
 <br>
 <img width="" alt="" src="">
 
