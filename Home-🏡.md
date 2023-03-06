@@ -1,4 +1,4 @@
-# Leertaak: Server-side Rendering🌐
+# Leertaak: Server-Side Rendering🌐
 
 ## Inhoudsopgave
 * [Opdracht criteria ✅](#Opdrachtcriteria)
