@@ -34,8 +34,9 @@ _P: Je combineert aangeboden principes en conventies op het gebied van frontend,
 *** 
 
 ### Analyseren 🔍
-- 
-- 
+- leertaak onderzoeken (presentatie, instructies lezen)
+- (de)briefing opdrachtgever
+-
 <br>
 <img width="" alt="" src="">
 
