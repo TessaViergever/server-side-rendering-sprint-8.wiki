@@ -56,24 +56,44 @@ _Aanpak Analysefase: grip krijgen op een taak door het voeren van een gesprek me
 <img width="" alt="" src="">
 
 ### Ontwerpen ✏️
+
+* idee-schetsen, wireframes en wireflows 
+* Content analyseren 
+* welke semantische HTML elementen nodig?
+* hoe layout in CSS maken?
+* welke JS + CSS voor interacties/animaties
+* Schets user story in wireframe/wireflow
+* Bepaal breakpoints
+* Breakdownschets + welke elementen statisch/dynamisch + welke delen in partials opdelen
+
 -
 -  
 <br>
 <img width="" alt="" src="">
 
 ### Bouwen 🔨
-- 
-- 
+
+
+* Server-side: Node, Express & EJS 
+* Client-side: HTML, CSS of JS (responsive + interactive)
+
 <br>
 <img width="" alt="" src="" >
 
 ### Integreren ♾
+
+* pagina publiceren cyclic.sh
 - 
-- 
+
 <br>
 <img width="" alt="" src="">
 
 ### Testen 🩺
+
+* code/design reviews
+* user tests 
+* toegankelijkheid (Lighthouse + handmatig)
+* documenteren + evt. extra iteratie 
 - 
 - 
 <br>
