@@ -37,21 +37,24 @@ _P: Je combineert aangeboden principes en conventies op het gebied van frontend,
 
 _Aanpak Analysefase: grip krijgen op een taak door het voeren van een gesprek met jouw opdrachtgever, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done._
 
-* _Kies User Story (uit backlog [FDND Agency](https://github.com/fdnd-agency))._
+* _Kies User Story✔_<br>
+➵ Als buurtbewoner wil ik meer informatie over een stekje kunnen lezen, om te kunnen overwegen of ik het stekje wil ruilen
 * _Welke content User Story staat al in REST API?_
-* _Relevant studentenwerk semester 1 bekijken_
-* _Briefing/debriefing_
+* _Relevant studentenwerk semester 1 bekijken✔_
+* _Briefing/debriefing ✖_
 * _Inrichten ontwikkelomgeving: Fork + clone leertaak._ ✔(06-03-'23)
-* _Server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON: Installeer de Node ontwikkelomgeving + installeer packages. Maak nodige Node server files + folders aan._
+* _Server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON: Installeer de Node ontwikkelomgeving + installeer packages. Maak nodige Node server files + folders aan✔_<br>
+➵ uiteindelijk gelukt na error app.js<br>
 * _Test de Node server: JSON v/d REST API fetchen + loggen._
 
+<img width="" alt="" src="">
 <br>
 <br>
 <br>
 
 - leertaak onderzoeken (presentatie, instructies lezen) ✔(06-03-'23) 
-- overleggen met klasgenoten (heb ik iets gemist + vragen welke opdrachtgever + hoe contact voor briefing)
-- (de)briefing opdrachtgever
+- overleggen met klasgenoten ✔ (heb ik iets gemist + vragen welke opdrachtgever + hoe contact voor briefing)
+- (de)briefing opdrachtgever ✖
 <br>
 <img width="" alt="" src="">
 
