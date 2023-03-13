@@ -8,7 +8,7 @@
 * [Integreren ♾](#Integreren)
 * [Testen 🩺](#Testen)
 
-*** 
+# 
 
 ### Opdracht criteria ✅
 
@@ -31,13 +31,13 @@ _P: Je combineert aangeboden principes en conventies op het gebied van frontend,
  _...Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_<br>
  _...Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren_
 
-*** 
+# 
 
 ### Analyseren 🔍
 
 _De Analysefase gaat om grip krijgen op een taak door het voeren van een gesprek met de opdrachtgever, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done._
 
-* _Kies User Story✔_<br>
+* Kies User Story✔ <br>
 ➵ Als buurtbewoner wil ik meer informatie over een stekje kunnen lezen, om te kunnen overwegen of ik het stekje wil ruilen
 
 * _Welke content User Story staat al in REST API?_
@@ -51,16 +51,12 @@ _De Analysefase gaat om grip krijgen op een taak door het voeren van een gesprek
 ➵ op 12-03-23 eindelijk gelukt (eerst steeds error module_not_found app.js)<br>
 * _Test de Node server: JSON v/d REST API fetchen + loggen._
 
-<img width="" alt="" src="">
-<br>
-<br>
 <br>
 
 - leertaak onderzoeken (presentatie, instructies lezen) ✔(06-03-'23) 
 - overleggen met klasgenoten ✔ (heb ik iets gemist + vragen welke opdrachtgever + hoe contact voor briefing)
 - (de)briefing opdrachtgever ✖
-<br>
-<img width="" alt="" src="">
+#
 
 ### Ontwerpen ✏️
 
@@ -73,26 +69,21 @@ _De Analysefase gaat om grip krijgen op een taak door het voeren van een gesprek
 * Bepaal breakpoints
 * Breakdownschets + welke elementen statisch/dynamisch + welke delen in partials opdelen
 
--
--  
-<br>
-<img width="" alt="" src="">
+#
 
 ### Bouwen 🔨
 
 * Server-side: Node, Express & EJS 
 * Client-side: HTML, CSS of JS (responsive + interactive)
 
-<br>
-<img width="" alt="" src="" >
+#
 
 ### Integreren ♾
 
 * pagina publiceren cyclic.sh✔
 * Git commits✔
 
-<br>
-<img width="" alt="" src="">
+#
 
 ### Testen 🩺
 
@@ -100,8 +91,7 @@ _De Analysefase gaat om grip krijgen op een taak door het voeren van een gesprek
 * user tests 
 * toegankelijkheid (Lighthouse + handmatig)
 * documenteren + evt. extra iteratie 
-- 
-- 
+
 <br>
 <img width="" alt="" src="">
 
