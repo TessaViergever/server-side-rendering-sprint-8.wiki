@@ -53,11 +53,11 @@ Op 06-03-23 de leertaak onderzocht (presentatie slides bekeken, instructies gele
 
 ### Ontwerpen ✏️
 
-* idee-schetsen, wireframes en wireflows 
+* Idee-schetsen, wireframes en wireflows 
 * Content analyseren 
-* welke semantische HTML elementen nodig?
-* hoe layout in CSS maken?
-* welke JS + CSS voor interacties/animaties
+* Welke semantische HTML elementen nodig?
+* Hoe layout in CSS maken?
+* Welke JS + CSS voor interacties/animaties
 * Schets user story in wireframe/wireflow
 * Bepaal breakpoints
 * Breakdownschets + welke elementen statisch/dynamisch + welke delen in partials opdelen
