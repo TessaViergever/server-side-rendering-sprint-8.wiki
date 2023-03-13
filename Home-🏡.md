@@ -35,27 +35,20 @@ _P: Je combineert aangeboden principes en conventies op het gebied van frontend,
 
 ### Analyseren 🔍
 
-_De Analysefase gaat om grip krijgen op een taak door het voeren van een gesprek met de opdrachtgever, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done._
+De Analysefase gaat om grip krijgen op een taak door het voeren van een gesprek met de opdrachtgever, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done.
 
-* Kies User Story✔ <br>
-➵ Als buurtbewoner wil ik meer informatie over een stekje kunnen lezen, om te kunnen overwegen of ik het stekje wil ruilen
-
-* _Welke content User Story staat al in REST API?_
-
-* _Relevant studentenwerk semester 1 bekijken✔_
-
-* _Briefing/debriefing ✖_
--> niet gedaan, niet bij gesprek met opdrachtgever. 
-* _Inrichten ontwikkelomgeving: Fork + clone leertaak._ ✔(06-03-'23)
-* _Server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON: Installeer de Node ontwikkelomgeving + installeer packages. Maak nodige Node server files + folders aan✔_<br>
-➵ op 12-03-23 eindelijk gelukt (eerst steeds error module_not_found app.js)<br>
-* _Test de Node server: JSON v/d REST API fetchen + loggen._
+* ✔ ~~Kies User Story~~ ➜ Als buurtbewoner wil ik meer informatie over een stekje kunnen lezen, om te kunnen overwegen of ik het stekje wil ruilen
+* ✔ ~~Welke content staat al in REST API?~~ ➜ Voorbeeld stekje (https://api.buurtcampus-oost.fdnd.nl/api/v1/stekjes)
+* ✔ ~~Relevant studentenwerk semester 1 bekijken~~
+* ✖ Briefing/debriefing ➜ niet gedaan, niet aanwezig bij gesprek met opdrachtgever
+* ✔ ~~Inrichten ontwikkelomgeving: Fork + clone leertaak~~ (06-03-'23)
+* ✔ ~~Installeer de Node ontwikkelomgeving + installeer packages | Maak nodige Node server files + folders aan~~ ➜ (12-03-23) gelukt na error module_not_found app.js
+* Test de Node server: JSON v/d REST API fetchen + loggen
 
 <br>
 
-- leertaak onderzoeken (presentatie, instructies lezen) ✔(06-03-'23) 
-- overleggen met klasgenoten ✔ (heb ik iets gemist + vragen welke opdrachtgever + hoe contact voor briefing)
-- (de)briefing opdrachtgever ✖
+Op 06-03-23 de leertaak onderzocht (presentatie slides bekeken, instructies gelezen). Contact opgenomen met klasgenoten over de opdracht (welke opdrachtgever?/heb ik iets gemist?). De (de)briefing heb ik gemist, deze heb ik nagelezen van een klasgenoot zodat het duidelijk is wat de opdracht is. De opdrachtgever ben ik mee bekend uit semester 1 (Buurtcampus Oost - project Plant Swap). 
+
 #
 
 ### Ontwerpen ✏️
