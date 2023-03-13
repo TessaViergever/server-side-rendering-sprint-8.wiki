@@ -25,7 +25,7 @@ _P: Je combineert aangeboden principes en conventies op het gebied van frontend,
 **_Deze opdracht is ✔ als:_**
 
  _...Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API_<br>
- _...Je website is online gepubliceerd_<br>
+ _✔Je website is online gepubliceerd_<br>
  _...Je hebt je proces bijgehouden in de wiki_<br>
  _...Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
  _...Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_<br>
@@ -35,16 +35,20 @@ _P: Je combineert aangeboden principes en conventies op het gebied van frontend,
 
 ### Analyseren 🔍
 
-_Aanpak Analysefase: grip krijgen op een taak door het voeren van een gesprek met jouw opdrachtgever, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done._
+_De Analysefase gaat om grip krijgen op een taak door het voeren van een gesprek met de opdrachtgever, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done._
 
 * _Kies User Story✔_<br>
 ➵ Als buurtbewoner wil ik meer informatie over een stekje kunnen lezen, om te kunnen overwegen of ik het stekje wil ruilen
+
 * _Welke content User Story staat al in REST API?_
+
 * _Relevant studentenwerk semester 1 bekijken✔_
+
 * _Briefing/debriefing ✖_
+-> niet gedaan, niet bij gesprek met opdrachtgever. 
 * _Inrichten ontwikkelomgeving: Fork + clone leertaak._ ✔(06-03-'23)
 * _Server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON: Installeer de Node ontwikkelomgeving + installeer packages. Maak nodige Node server files + folders aan✔_<br>
-➵ uiteindelijk gelukt na error app.js<br>
+➵ op 12-03-23 eindelijk gelukt (eerst steeds error module_not_found app.js)<br>
 * _Test de Node server: JSON v/d REST API fetchen + loggen._
 
 <img width="" alt="" src="">
@@ -76,7 +80,6 @@ _Aanpak Analysefase: grip krijgen op een taak door het voeren van een gesprek me
 
 ### Bouwen 🔨
 
-
 * Server-side: Node, Express & EJS 
 * Client-side: HTML, CSS of JS (responsive + interactive)
 
@@ -85,15 +88,15 @@ _Aanpak Analysefase: grip krijgen op een taak door het voeren van een gesprek me
 
 ### Integreren ♾
 
-* pagina publiceren cyclic.sh
-- 
+* pagina publiceren cyclic.sh✔
+* Git commits✔
 
 <br>
 <img width="" alt="" src="">
 
 ### Testen 🩺
 
-* code/design reviews
+* code/design reviews -> in W2 klasgenoten vragen (in W1 nog geen code/koppeling)
 * user tests 
 * toegankelijkheid (Lighthouse + handmatig)
 * documenteren + evt. extra iteratie 
