@@ -37,12 +37,12 @@ _P: Je combineert aangeboden principes en conventies op het gebied van frontend,
 
 De Analysefase gaat om grip krijgen op een taak door het voeren van een gesprek met de opdrachtgever, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done.
 
-✔ ~~Kies User Story~~ ➜ Als buurtbewoner wil ik meer informatie over een stekje kunnen lezen, om te kunnen overwegen of ik het stekje wil ruilen
-✔ ~~Welke content staat al in REST API?~~ ➜ Voorbeeld stekje (https://api.buurtcampus-oost.fdnd.nl/api/v1/stekjes)
-✔ ~~Relevant studentenwerk semester 1 bekijken~~
-✖ Briefing/debriefing ➜ niet gedaan, niet aanwezig bij gesprek met opdrachtgever
-✔ ~~Inrichten ontwikkelomgeving: Fork + clone leertaak~~ (06-03-'23)
-✔ ~~Installeer de Node ontwikkelomgeving + installeer packages | Maak nodige Node server files + folders aan~~ ➜ (12-03-23) gelukt na error module_not_found app.js
+✔ ~~Kies User Story~~ ➜ Als buurtbewoner wil ik meer informatie over een stekje kunnen lezen, om te kunnen overwegen of ik het stekje wil ruilen<br>
+✔ ~~Welke content staat al in REST API?~~ ➜ Voorbeeld stekje (https://api.buurtcampus-oost.fdnd.nl/api/v1/stekjes)<br>
+✔ ~~Relevant studentenwerk semester 1 bekijken~~<br>
+✖ Briefing/debriefing ➜ niet gedaan, niet aanwezig bij gesprek met opdrachtgever<br>
+✔ ~~Inrichten ontwikkelomgeving: Fork + clone leertaak~~ (06-03-'23)<br>
+✔ ~~Installeer de Node ontwikkelomgeving + installeer packages | Maak nodige Node server files + folders aan~~ ➜ (12-03-23) gelukt na error module_not_found app.js<br>
 * Test de Node server: JSON v/d REST API fetchen + loggen
 
 <br>
@@ -73,16 +73,16 @@ Op 06-03-23 de leertaak onderzocht (presentatie slides bekeken, instructies gele
 
 ### Integreren ♾
 
-* pagina publiceren cyclic.sh✔
-* Git commits✔
+✔Pagina publiceren cyclic.sh<br>
+✔Git commits
 
 #
 
 ### Testen 🩺
 
-* code/design reviews -> in W2 klasgenoten vragen (in W1 nog geen code/koppeling)
-* user tests 
-* toegankelijkheid (Lighthouse + handmatig)
+* code/design reviews -> in W2 klasgenoten vragen (in W1 nog geen code/koppeling) ✖
+* user tests ✖
+* toegankelijkheid (Lighthouse + handmatig) ✖
 * documenteren + evt. extra iteratie 
 
 <br>
