@@ -1,12 +1,12 @@
 # Leertaak: Server-Side Rendering🌐
 
 ## Inhoudsopgave
-* [Opdracht criteria ✅](#Opdrachtcriteria)
-* [Analyseren 🔍](#Analyseren)
-* [Ontwerpen ✏️](#Ontwerpen)
-* [Bouwen 🔨](#Bouwen)
-* [Integreren ♾](#Integreren)
-* [Testen 🩺](#Testen)
+* [Opdracht criteria ✅](https://github.com/TessaViergever/server-side-rendering-sprint-8/wiki/Home-%F0%9F%8F%A1#opdracht-criteria-)
+* [Analyseren 🔍](https://github.com/TessaViergever/server-side-rendering-sprint-8/wiki/Home-%F0%9F%8F%A1#analyseren-)
+* [Ontwerpen ✏️](https://github.com/TessaViergever/server-side-rendering-sprint-8/wiki/Home-%F0%9F%8F%A1#ontwerpen-%EF%B8%8F)
+* [Bouwen 🔨](https://github.com/TessaViergever/server-side-rendering-sprint-8/wiki/Home-%F0%9F%8F%A1#bouwen-)
+* [Integreren ♾](https://github.com/TessaViergever/server-side-rendering-sprint-8/wiki/Home-%F0%9F%8F%A1#integreren-)
+* [Testen 🩺](https://github.com/TessaViergever/server-side-rendering-sprint-8/wiki/Home-%F0%9F%8F%A1#testen-)
 
 # 
 
