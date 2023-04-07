@@ -24,7 +24,7 @@ _P: Je combineert aangeboden principes en conventies op het gebied van frontend,
 
 **Deze opdracht is ✅ als:**
 
- _...Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API_<br>
+ _✅Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API_<br>
  _✅Je website is online gepubliceerd_<br>
  _✅Je hebt je proces bijgehouden in de wiki_<br>
  _✅Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
@@ -77,12 +77,42 @@ Op 06-03-23 de leertaak onderzocht (presentatie slides bekeken, instructies gele
 * Server-side: Node, Express & EJS 
 * Client-side: HTML, CSS of JS (responsive + interactive)
 
+Ik heb gewerkt in Node met Express framework. De HTML staat in EJS bestanden. De footer en header staan in partials zodat deze slechts op een plek aangepast hoeven worden (en niet los op elke pagina).
+
+Geprobeerd om mijn code uit sprint 5 gedeeltelijk over te nemen maar wel mee te nemen wat ik heb geleerd in de tussentijd (bijv ook naar mijn issues gekeken van sprint 5 voor ik klakkeloos dingen ging overnemen). De opdrachtgever vond de carousel met buurtbewoners leuk, dus die wilde ik erin houden maar heb deze wel aangepast. Zo heb ik de lorem ipsum tekst weggehaald. Ook heb ik social media icons gebruikt ipv emoji's. Verder heb ik wat met de kleuren gespeeld.
+<br>
+<br>
+Sprint 5 footer social media icons:
+<br>
+<img width="500" alt="sprint 5 emoji's in footer als social media icons" src="https://user-images.githubusercontent.com/112861180/230636092-8b13c5ca-f931-4409-9230-a6c6b2a7ed34.png">
+<br>
+<br>
+In sprint 8 heb ik icons gebruikt voor de social media in de footer. Dit staat een stuk professioneler vind ik. 
+<br>
+<img width="500" alt="nieuwe social media icons in footer" src="https://user-images.githubusercontent.com/112861180/230636099-00cc3ff5-ab08-4586-b3f3-d7042cd05bd7.png">
+<br>
+<br>
+Sprint 5: lorem ipsum tekst boven de carousel. 
+<br>
+<img width="500" alt="tekst boven carousel in sprint 5 nog lorem ipsum" src="https://user-images.githubusercontent.com/112861180/230636115-fb36f071-4600-4ff6-bc5c-f91c2a0058ce.png">
+<br>
+<br>
+In sprint 8 heb ik een echte tekst gebruikt voor boven de carousel, dat ziet er een stuk netter uit. 
+<br>
+<img width="500" alt="in sprint 8 nieuwe echte tekst boven carousel" src="https://user-images.githubusercontent.com/112861180/230636128-922e6732-43d3-4751-acd5-46e704130781.png">
+
+
 #
 
 ### Integreren ♾
 
 ✔Pagina publiceren cyclic.sh<br>
 ✔Git commits
+
+<img width="600" alt="website succesvol gepubliceerd via cyclic" src="https://user-images.githubusercontent.com/112861180/230634849-9b53c9b7-e229-48aa-a99e-277dd7ebf914.png">
+<br>
+🌐 https://kind-fish-turtleneck-shirt.cyclic.app (edit: in sprint 9 offline gehaald wegens limiet op cyclic)
+
 
 #
 
