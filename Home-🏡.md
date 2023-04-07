@@ -22,14 +22,14 @@ _C: Je luistert en vraagt door, neemt wat een ander zegt serieus_<br>
 _C: Je kan ontwerpkeuzes, eigen ideeën en producten begrijpelijk overbrengen aan belanghebbenden_<br>
 _P: Je combineert aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren_
 
-**Deze opdracht is ✔ als:**
+**Deze opdracht is ✅ als:**
 
  _...Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API_<br>
- _✔Je website is online gepubliceerd_<br>
- _...Je hebt je proces bijgehouden in de wiki_<br>
- _...Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
+ _✅Je website is online gepubliceerd_<br>
+ _✅Je hebt je proces bijgehouden in de wiki_<br>
+ _✅Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren_<br>
  _...Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen_<br>
- _...Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren_
+ _✅Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren_
 
 # 
 
@@ -45,8 +45,16 @@ De Analysefase gaat om grip krijgen op een taak door het voeren van een gesprek 
 ✔ ~~Installeer de Node ontwikkelomgeving + installeer packages | Maak nodige Node server files + folders aan~~ ➜ (12-03-23) gelukt na error module_not_found app.js<br>
 * Test de Node server: JSON v/d REST API fetchen + loggen
 
+<img width="600" alt="error in vsc module-not-found" src="https://user-images.githubusercontent.com/112861180/230631809-735eed2d-80f3-41d0-9eda-2012fd02a073.png">
 <br>
-
+error in VSC: module_not_found.
+<br>
+<br>
+<img width="600" alt="trying npm install in vsc prompt" src="https://user-images.githubusercontent.com/112861180/230631757-5c9e5d8a-494b-49b6-a412-23a14655ae74.png">
+<br>
+In VSC de help optie gevolgd, geen succes. Online naar oplossingen gezocht, zoals de tip van Stackoverflow: probeer npm install nogmaals, geen succes. Na lang zelf puzzelen heb ik online contact gezocht met een docent. Die had de oplossing: mijn document heet server.js, de package.json verwees naar app.js. Die twee moeten overeen komen anders krijg je de melding dat de module not found is. 
+<br>
+<br>
 Op 06-03-23 de leertaak onderzocht (presentatie slides bekeken, instructies gelezen). Contact opgenomen met klasgenoten over de opdracht (welke opdrachtgever?/heb ik iets gemist?). De (de)briefing heb ik gemist, deze heb ik nagelezen van een klasgenoot zodat het duidelijk is wat de opdracht is. De opdrachtgever ben ik mee bekend uit semester 1 (Buurtcampus Oost - project Plant Swap). 
 
 #
@@ -87,4 +95,5 @@ Op 06-03-23 de leertaak onderzocht (presentatie slides bekeken, instructies gele
 
 <br>
 <img width="" alt="" src="">
-
+<img width="" alt="" src="">
+<img width="" alt="" src="">
